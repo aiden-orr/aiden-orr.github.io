@@ -22,14 +22,14 @@ header {
 h1 {
     font-family: Georgia, serif;
     color: #f57c00;
-    font-size: 2.5rem;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
     margin: 0;
 }
 
 h2 {
     font-family: Georgia, serif;
     color: #f57c00;
-    font-size: 2rem;
+    font-size: clamp(1.5rem, 3vw, 2rem);
     text-align: center;
 }
 
@@ -183,7 +183,7 @@ th {
 
 .slideshow img {
     width: 100%;
-    height: 400px;
+    height: clamp(250px, 40vw, 400px);
     object-fit: contain;
 }
 
@@ -209,14 +209,6 @@ th {
 }
 
 @media screen and (max-width: 768px) {
-    h1 {
-        font-size: 1.8rem;
-    }
-
-    h2 {
-        font-size: 1.5rem;
-    }
-
     main {
         padding: 15px;
     }
@@ -228,9 +220,5 @@ th {
 
     .product-grid {
         grid-template-columns: 1fr;
-    }
-
-    .slideshow img {
-        height: 250px;
     }
 }
