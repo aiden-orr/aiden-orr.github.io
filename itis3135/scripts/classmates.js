@@ -19,35 +19,36 @@ async function loadClassmates() {
             }
 
             const card = document.createElement("article");
+
+            // Class used to apply consistent styling to each classmate card.
             card.className = "classmate-card";
+
+            const fullName = [data.firstName, data.lastName]
+                .filter(Boolean).join(" ") || username;
+
+            const mascot = [data.adjectives, data.animal]
+                .filter(Boolean).join(" ");
 
             if (data.img) {
                 const picture = document.createElement("img");
                 picture.src = data.img;
-                picture.alt = username;
+                picture.alt = data.pictureAlt || `Photo of ${fullName}`;
                 picture.loading = "lazy";
                 card.appendChild(picture);
             }
 
             const name = document.createElement("h3");
-
-            name.textContent = [
-                data.firstName,
-                data.lastName
-            ].filter(Boolean).join(" ") || username;
-
+            name.textContent = mascot
+                ? `${fullName} | ${mascot}`
+                : fullName;
             card.appendChild(name);
 
-            for (const [key, value] of Object.entries(data)) {
-                if (
-                    /mascot|animal|quote|background|caption/i.test(key) &&
-                    typeof value === "string" &&
-                    value.trim() !== ""
-                ) {
-                    const paragraph = document.createElement("p");
-                    paragraph.textContent = value;
-                    card.appendChild(paragraph);
-                }
+            if (data.quote) {
+                const quote = document.createElement("p");
+                quote.textContent = data.quoteAuthor
+                    ? `"${data.quote}" — ${data.quoteAuthor}`
+                    : `"${data.quote}"`;
+                card.appendChild(quote);
             }
 
             container.appendChild(card);
