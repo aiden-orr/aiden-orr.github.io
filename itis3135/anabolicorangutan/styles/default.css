@@ -226,7 +226,7 @@ summary {
 
 /* Preserve hidden elements when JavaScript filters products. */
 [hidden] {
-    display: none !important;
+    display: none;
 }
 
 @media screen and (max-width: 768px) {
