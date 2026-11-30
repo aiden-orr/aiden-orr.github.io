@@ -125,6 +125,7 @@ button:focus {
 input,
 select,
 textarea {
+    box-sizing: border-box;
     background-color: var(--surface);
     color: var(--text);
     border: 1px solid var(--orange);
