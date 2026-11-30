@@ -1,27 +1,27 @@
 // Featured products displayed in the home page slideshow.
 const slides = [
     {
-        image: "images/hoodie.jpeg",
+        image: "images/jungle-hoodie.svg",
         caption: "Anabolic Training Hoodie"
     },
     {
-        image: "images/shirt.jpeg",
+        image: "images/performance-shirt.svg",
         caption: "Anabolic Training Shirt"
     },
     {
-        image: "images/shorts.jpeg",
+        image: "images/training-shorts.svg",
         caption: "Anabolic Training Shorts"
     },
     {
-        image: "images/gymbag.jpeg",
+        image: "images/gym-bag.svg",
         caption: "Anabolic Gym Bag"
     },
     {
-        image: "images/belt.jpeg",
+        image: "images/lifting-belt.svg",
         caption: "Anabolic Lifting Belt"
     },
     {
-        image: "images/straps.jpeg",
+        image: "images/lifting-straps.svg",
         caption: "Anabolic Lifting Straps"
     }
 ];
