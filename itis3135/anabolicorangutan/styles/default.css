@@ -143,11 +143,11 @@ th {
     color: #171717;
 }
 
-/* Class used to arrange products in a responsive grid. */
+/* Class used to arrange products in a responsive layout. */
 .product-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    grid-gap: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     margin: 30px 0;
 }
 
@@ -158,6 +158,9 @@ th {
     border-radius: 10px;
     padding: 20px;
     text-align: center;
+    flex: 1 1 250px;
+    margin: 12px;
+    min-width: 0;
 }
 
 .product-card img {
@@ -240,6 +243,10 @@ summary {
     }
 
     .product-grid {
-        grid-template-columns: 1fr;
+        flex-direction: column;
+    }
+
+    .product-card {
+        flex: 0 1 auto;
     }
 }
