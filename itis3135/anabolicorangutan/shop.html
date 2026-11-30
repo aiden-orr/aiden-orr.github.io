@@ -5,84 +5,156 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Anabolic Orangutan Fitness Co. | Shop</title>
     <link rel="stylesheet" href="styles/default.css">
-    <link rel="icon" href="images/favicon.jpeg">
+    <link rel="icon" href="images/favicon.jpeg" type="image/jpeg">
+
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
-    <!-- Div used to load the shared business header. -->
+    <!-- This div loads the shared business website header. -->
     <div data-include="components/header.html"></div>
 
     <main>
         <h2>Shop</h2>
 
-        <p>Explore our collection of fitness apparel and training accessories. Every product is designed to combine comfort, performance, and the unique Anabolic Orangutan style.</p>
+        <p>
+            Explore our collection of fitness apparel and training
+            accessories. Our products are designed for comfort,
+            performance, and durability in the gym.
+        </p>
 
-        <p>Use the category buttons below to browse our products. Whether you need comfortable gym clothing or additional support during heavy lifts, we have something for your training needs.</p>
+        <p>Lift Heavy. Go Bananas.</p>
 
-        <!-- Class used to organize the product filtering buttons. -->
-        <section class="filter-buttons">
-            <button type="button" data-filter="all">All Products</button>
-            <button type="button" data-filter="clothing">Clothing</button>
-            <button type="button" data-filter="accessories">Accessories</button>
-        </section>
+        <!-- This div and class group the product filtering buttons. -->
+        <div class="filter-buttons">
+            <button type="button" data-filter="all" aria-pressed="true">
+                All Products
+            </button>
 
-        <!-- Classes used to organize and style product cards.
-             Data attributes allow JavaScript to filter products by category. -->
-        <section class="product-grid">
+            <button type="button" data-filter="apparel" aria-pressed="false">
+                Apparel
+            </button>
 
-            <article class="product-card" data-category="clothing">
-                <img src="images/hoodie.jpeg" alt="Anabolic Orangutan training hoodie">
-                <h3>Anabolic Training Hoodie</h3>
-                <p>Comfortable hoodie designed for warming up and everyday wear.</p>
+            <button type="button" data-filter="accessories" aria-pressed="false">
+                Accessories
+            </button>
+        </div>
+
+        <!-- This div and class arrange product cards in a responsive flex layout. -->
+        <div class="product-row">
+
+            <!-- The product-card class provides consistent product styling.
+                 The data-category attribute allows JavaScript to filter products. -->
+            <article class="product-card" data-category="apparel">
+                <h3>Jungle Hoodie</h3>
+
+                <figure>
+                    <img src="images/hoodie.jpeg"
+                         alt="Anabolic Orangutan fitness hoodie">
+                    <figcaption>Jungle Hoodie</figcaption>
+                </figure>
+
+                <p>
+                    A comfortable hoodie designed for warming up,
+                    training, and everyday wear.
+                </p>
+
                 <p class="price">$49.99</p>
             </article>
 
-            <article class="product-card" data-category="clothing">
-                <img src="images/shirt.jpeg" alt="Anabolic Orangutan workout shirt">
-                <h3>Anabolic Training Shirt</h3>
-                <p>Lightweight training shirt featuring our signature orangutan logo.</p>
-                <p class="price">$24.99</p>
-            </article>
+            <article class="product-card" data-category="apparel">
+                <h3>Performance Shirt</h3>
 
-            <article class="product-card" data-category="clothing">
-                <img src="images/shorts.jpeg" alt="Anabolic Orangutan training shorts">
-                <h3>Anabolic Training Shorts</h3>
-                <p>Flexible athletic shorts designed for unrestricted movement.</p>
+                <figure>
+                    <img src="images/shirt.jpeg"
+                         alt="Anabolic Orangutan performance training shirt">
+                    <figcaption>Performance Shirt</figcaption>
+                </figure>
+
+                <p>
+                    A lightweight and breathable shirt designed
+                    for intense workouts.
+                </p>
+
                 <p class="price">$29.99</p>
             </article>
 
-            <article class="product-card" data-category="accessories">
-                <img src="images/gymbag.jpeg" alt="Anabolic Orangutan gym bag">
-                <h3>Anabolic Gym Bag</h3>
-                <p>Spacious gym bag for clothing, equipment, and training essentials.</p>
-                <p class="price">$39.99</p>
+            <article class="product-card" data-category="apparel">
+                <h3>Training Shorts</h3>
+
+                <figure>
+                    <img src="images/shorts.jpeg"
+                         alt="Anabolic Orangutan athletic training shorts">
+                    <figcaption>Training Shorts</figcaption>
+                </figure>
+
+                <p>
+                    Flexible training shorts designed for comfort
+                    and freedom of movement.
+                </p>
+
+                <p class="price">$34.99</p>
             </article>
 
             <article class="product-card" data-category="accessories">
-                <img src="images/belt.jpeg" alt="Anabolic Orangutan weightlifting belt">
-                <h3>Anabolic Lifting Belt</h3>
-                <p>Supportive lifting belt designed for heavy strength training.</p>
+                <h3>Gym Bag</h3>
+
+                <figure>
+                    <img src="images/gymbag.jpeg"
+                         alt="Anabolic Orangutan fitness gym bag">
+                    <figcaption>Gym Bag</figcaption>
+                </figure>
+
+                <p>
+                    A durable gym bag with plenty of room for
+                    your workout equipment and accessories.
+                </p>
+
                 <p class="price">$44.99</p>
             </article>
 
             <article class="product-card" data-category="accessories">
-                <img src="images/straps.jpeg" alt="Anabolic Orangutan weightlifting straps">
-                <h3>Anabolic Lifting Straps</h3>
-                <p>Durable lifting straps designed to assist with grip during training.</p>
+                <h3>Lifting Belt</h3>
+
+                <figure>
+                    <img src="images/belt.jpeg"
+                         alt="Weightlifting belt for strength training">
+                    <figcaption>Lifting Belt</figcaption>
+                </figure>
+
+                <p>
+                    A supportive lifting belt designed for
+                    strength training and heavy lifts.
+                </p>
+
+                <p class="price">$39.99</p>
+            </article>
+
+            <article class="product-card" data-category="accessories">
+                <h3>Lifting Straps</h3>
+
+                <figure>
+                    <img src="images/straps.jpeg"
+                         alt="Weightlifting straps for grip support">
+                    <figcaption>Lifting Straps</figcaption>
+                </figure>
+
+                <p>
+                    Durable lifting straps designed to provide
+                    additional grip support during training.
+                </p>
+
                 <p class="price">$14.99</p>
             </article>
 
-        </section>
-
-        <p>Not sure which clothing size to choose? Visit our <a href="size-guide.html">Size Guide</a> for assistance.</p>
+        </div>
     </main>
 
-    <!-- Div used to load the shared business footer. -->
+    <!-- This div loads the shared business website footer. -->
     <div data-include="components/footer.html"></div>
 
-    <script src="scripts/shop.js"></script>
     <script src="scripts/HTMLInclude.min.js"></script>
-    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="scripts/shop.js"></script>
 </body>
 </html>
