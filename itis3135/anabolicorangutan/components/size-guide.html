@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anabolic Orangutan Fitness Co. | Size Guide</title>
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="icon" href="images/favicon.jpeg">
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- Div used to load the shared business header. -->
+    <div data-include="components/header.html"></div>
+
+    <main>
+        <h2>Size Guide</h2>
+
+        <p>Finding the right fit is important for comfortable and effective training. Our clothing is designed to provide flexibility and comfort throughout your workouts.</p>
+
+        <p>Use the sizing chart and interactive size calculator below to find your recommended clothing size. Measurements should be taken in inches using a flexible measuring tape.</p>
+
+        <figure>
+            <img src="images/shirt.jpeg" alt="Anabolic Orangutan training shirt" width="350">
+            <figcaption>Find the Right Fit for Your Training.</figcaption>
+        </figure>
+
+        <h3>Clothing Size Chart</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th scope="col">Size</th>
+                    <th scope="col">Chest (Inches)</th>
+                    <th scope="col">Waist (Inches)</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Small</td>
+                    <td>34–36</td>
+                    <td>28–30</td>
+                </tr>
+
+                <tr>
+                    <td>Medium</td>
+                    <td>37–40</td>
+                    <td>31–33</td>
+                </tr>
+
+                <tr>
+                    <td>Large</td>
+                    <td>41–44</td>
+                    <td>34–36</td>
+                </tr>
+
+                <tr>
+                    <td>Extra Large</td>
+                    <td>45–48</td>
+                    <td>37–40</td>
+                </tr>
+
+                <tr>
+                    <td>XXL</td>
+                    <td>49–52</td>
+                    <td>41–44</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Interactive Size Calculator</h3>
+
+        <p>Choose your clothing type and enter your measurement to receive a recommended size.</p>
+
+        <!-- IDs allow JavaScript to access the form inputs
+             and display the calculated size recommendation. -->
+        <form id="size-form">
+            <label for="clothing-type">Clothing Type:</label>
+
+            <select id="clothing-type" required>
+                <option value="chest">Shirt or Hoodie</option>
+                <option value="waist">Training Shorts</option>
+            </select>
+
+            <label for="measurement">Measurement in Inches:</label>
+
+            <input type="number"
+                   id="measurement"
+                   min="1"
+                   max="100"
+                   step="0.1"
+                   required>
+
+            <button type="submit">Find My Size</button>
+            <button type="reset">Reset</button>
+        </form>
+
+        <!-- ID used to display the dynamic size recommendation. -->
+        <p id="size-result" aria-live="polite"></p>
+
+        <h3>Measuring Tips</h3>
+
+        <ul>
+            <li><strong>Chest:</strong> Measure around the fullest part of your chest.</li>
+            <li><strong>Waist:</strong> Measure around your natural waistline.</li>
+            <li><strong>Relaxed Fit:</strong> Consider choosing a larger size if you prefer looser clothing.</li>
+        </ul>
+
+        <p>Our sizing recommendations are general guidelines. Individual fit preferences may vary.</p>
+    </main>
+
+    <!-- Div used to load the shared business footer. -->
+    <div data-include="components/footer.html"></div>
+
+    <script src="scripts/size-guide.js"></script>
+    <script src="scripts/HTMLInclude.min.js"></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+</body>
+</html>

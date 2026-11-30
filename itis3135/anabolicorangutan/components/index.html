@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anabolic Orangutan Fitness Co. | Home</title>
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="icon" href="images/favicon.jpeg">
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- Div used to load the shared business header. -->
+    <div data-include="components/header.html"></div>
+
+    <main>
+        <h2>Home</h2>
+
+        <figure>
+            <img src="images/orangutan.jpeg" alt="Muscular orangutan wearing Anabolic Orangutan fitness apparel" width="450">
+            <figcaption>Built for the Beast Within.</figcaption>
+        </figure>
+
+        <p>Welcome to Anabolic Orangutan Fitness Co., where strength meets style. We provide fitness apparel and training accessories designed for athletes, weightlifters, and anyone looking to improve themselves in the gym.</p>
+
+        <p>From comfortable workout clothing to dependable lifting accessories, our products are designed to help you train confidently. Whether you are beginning your fitness journey or chasing your next personal record, Anabolic Orangutan has something for you.</p>
+
+        <h3>Featured Products</h3>
+
+        <!-- Class provides slideshow styling, while IDs allow JavaScript
+             to update the featured product image and information. -->
+        <section class="slideshow">
+            <figure>
+                <img id="slide-image" src="images/hoodie.jpeg" alt="Anabolic Orangutan training hoodie">
+                <figcaption id="slide-caption">Anabolic Training Hoodie</figcaption>
+            </figure>
+
+            <button type="button" id="previous-slide">Previous</button>
+            <button type="button" id="next-slide">Next</button>
+        </section>
+
+        <h3>Find Your Next Training Essential</h3>
+
+        <p>Explore our collection of fitness apparel and accessories on our <a href="shop.html">Shop</a> page. Need help finding the perfect fit? Visit our <a href="size-guide.html">Size Guide</a> before choosing your next workout outfit.</p>
+    </main>
+
+    <!-- Div used to load the shared business footer. -->
+    <div data-include="components/footer.html"></div>
+
+    <script src="scripts/slideshow.js"></script>
+    <script src="scripts/HTMLInclude.min.js"></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+</body>
+</html>

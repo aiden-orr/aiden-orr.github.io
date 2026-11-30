@@ -1,0 +1,236 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #171717;
+    color: #f5f0e6;
+    font-family: Arial, sans-serif;
+    margin: 0 auto;
+    max-width: 1200px;
+    width: 95%;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #2d2d2d;
+    text-align: center;
+    padding: 25px;
+    border-bottom: 4px solid #f57c00;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    color: #f57c00;
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    color: #f57c00;
+    font-size: 2rem;
+    text-align: center;
+}
+
+h3 {
+    font-family: Georgia, serif;
+    color: #f57c00;
+    font-size: 1.4rem;
+}
+
+nav {
+    margin-top: 20px;
+    padding: 10px;
+    line-height: 2;
+}
+
+a,
+a:visited {
+    color: #ffad55;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #f5f0e6;
+    text-decoration: underline;
+}
+
+main {
+    min-height: 65vh;
+    padding: 30px 20px;
+}
+
+footer {
+    background-color: #2d2d2d;
+    border-top: 4px solid #f57c00;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+figure {
+    text-align: center;
+    margin: 25px auto;
+}
+
+figcaption {
+    font-style: italic;
+    margin-top: 10px;
+}
+
+button {
+    background-color: #f57c00;
+    color: #171717;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #ffad55;
+}
+
+input,
+select,
+textarea {
+    background-color: #2d2d2d;
+    color: #f5f0e6;
+    border: 1px solid #f57c00;
+    border-radius: 5px;
+    padding: 12px;
+    font-size: 1rem;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+form {
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+}
+
+th,
+td {
+    border: 1px solid #f57c00;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #f57c00;
+    color: #171717;
+}
+
+/* Class used to arrange products in a responsive grid. */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin: 30px 0;
+}
+
+/* Class used to give each product a consistent card layout. */
+.product-card {
+    background-color: #2d2d2d;
+    border: 1px solid #f57c00;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+}
+
+/* Class used to center the product filtering controls. */
+.filter-buttons {
+    text-align: center;
+    margin: 25px 0;
+}
+
+/* Class used to contain and center the featured product slideshow. */
+.slideshow {
+    max-width: 650px;
+    margin: 30px auto;
+    text-align: center;
+    background-color: #2d2d2d;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.slideshow img {
+    width: 100%;
+    height: 400px;
+    object-fit: contain;
+}
+
+/* Class used to highlight product prices. */
+.price {
+    color: #ffad55;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+/* ID used to display the interactive sizing recommendation. */
+#size-result {
+    text-align: center;
+    color: #ffad55;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin: 20px 0;
+}
+
+/* Preserve hidden elements when JavaScript filters products. */
+[hidden] {
+    display: none !important;
+}
+
+@media screen and (max-width: 768px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .slideshow img {
+        height: 250px;
+    }
+}

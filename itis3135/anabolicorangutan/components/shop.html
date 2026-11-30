@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anabolic Orangutan Fitness Co. | Shop</title>
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="icon" href="images/favicon.jpeg">
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- Div used to load the shared business header. -->
+    <div data-include="components/header.html"></div>
+
+    <main>
+        <h2>Shop</h2>
+
+        <p>Explore our collection of fitness apparel and training accessories. Every product is designed to combine comfort, performance, and the unique Anabolic Orangutan style.</p>
+
+        <p>Use the category buttons below to browse our products. Whether you need comfortable gym clothing or additional support during heavy lifts, we have something for your training needs.</p>
+
+        <!-- Class used to organize the product filtering buttons. -->
+        <section class="filter-buttons">
+            <button type="button" data-filter="all">All Products</button>
+            <button type="button" data-filter="clothing">Clothing</button>
+            <button type="button" data-filter="accessories">Accessories</button>
+        </section>
+
+        <!-- Classes used to organize and style product cards.
+             Data attributes allow JavaScript to filter products by category. -->
+        <section class="product-grid">
+
+            <article class="product-card" data-category="clothing">
+                <img src="images/hoodie.jpeg" alt="Anabolic Orangutan training hoodie">
+                <h3>Anabolic Training Hoodie</h3>
+                <p>Comfortable hoodie designed for warming up and everyday wear.</p>
+                <p class="price">$49.99</p>
+            </article>
+
+            <article class="product-card" data-category="clothing">
+                <img src="images/shirt.jpeg" alt="Anabolic Orangutan workout shirt">
+                <h3>Anabolic Training Shirt</h3>
+                <p>Lightweight training shirt featuring our signature orangutan logo.</p>
+                <p class="price">$24.99</p>
+            </article>
+
+            <article class="product-card" data-category="clothing">
+                <img src="images/shorts.jpeg" alt="Anabolic Orangutan training shorts">
+                <h3>Anabolic Training Shorts</h3>
+                <p>Flexible athletic shorts designed for unrestricted movement.</p>
+                <p class="price">$29.99</p>
+            </article>
+
+            <article class="product-card" data-category="accessories">
+                <img src="images/gymbag.jpeg" alt="Anabolic Orangutan gym bag">
+                <h3>Anabolic Gym Bag</h3>
+                <p>Spacious gym bag for clothing, equipment, and training essentials.</p>
+                <p class="price">$39.99</p>
+            </article>
+
+            <article class="product-card" data-category="accessories">
+                <img src="images/belt.jpeg" alt="Anabolic Orangutan weightlifting belt">
+                <h3>Anabolic Lifting Belt</h3>
+                <p>Supportive lifting belt designed for heavy strength training.</p>
+                <p class="price">$44.99</p>
+            </article>
+
+            <article class="product-card" data-category="accessories">
+                <img src="images/straps.jpeg" alt="Anabolic Orangutan weightlifting straps">
+                <h3>Anabolic Lifting Straps</h3>
+                <p>Durable lifting straps designed to assist with grip during training.</p>
+                <p class="price">$14.99</p>
+            </article>
+
+        </section>
+
+        <p>Not sure which clothing size to choose? Visit our <a href="size-guide.html">Size Guide</a> for assistance.</p>
+    </main>
+
+    <!-- Div used to load the shared business footer. -->
+    <div data-include="components/footer.html"></div>
+
+    <script src="scripts/shop.js"></script>
+    <script src="scripts/HTMLInclude.min.js"></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+</body>
+</html>
